@@ -1,0 +1,3 @@
+[submodule "Math App Game"]
+	path = Math App Game
+	url = git@github.com:etamburello/CSE4095-math-practice-app.git
